@@ -1,2 +1,3 @@
-# advanced-booking-system-sd5u
-Repository to test GitHub automation for issue management
+# Advanced Booking System Sd5U
+
+A repository to test GitHub automation for issue management.
